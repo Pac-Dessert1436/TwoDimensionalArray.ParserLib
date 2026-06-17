@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    
+    <PackageId>TwoDimensionalArray.ParserLib</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Pac-Dessert1436</Authors>
+    <Description>A lightweight parser library for 2DA (Two-Dimensional Array) files.</Description>
+    <PackageTags>2da;parser;gamedev;game-data;data-format;game-development</PackageTags>
+    <PackageProjectUrl>https://github.com/Pac-Dessert1436/TwoDimensionalArray.ParserLib</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Pac-Dessert1436/TwoDimensionalArray.ParserLib</RepositoryUrl>
+    <LicenseExpression>BSD-3-Clause</LicenseExpression>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <IncludeSource>true</IncludeSource>
+  </PropertyGroup>
+
+</Project>
